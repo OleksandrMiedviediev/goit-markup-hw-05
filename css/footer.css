@@ -98,11 +98,16 @@
     background-color: transparent;
     margin-right: 24px;
     font-size: 12px;
-    line-height: 1.5;
+    line-height: 2;
     letter-spacing: 0.04em;
     filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.15));
     color: #ffffff;
+    transition: border-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 
+}
+.footer-form-input:focus,
+.footer-form-input:focus-visible {
+    border-color: #31d0aa;
 }
 .footer-form-input::placeholder {
     color: #ffffff;
@@ -130,6 +135,11 @@
     min-width: 165px;
     font-weight: 500;
     cursor: pointer;
+    transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+.footer-form-btn:hover,
+.footer-form-btn:focus {
+    background-color: #31d0aa;
 }
 .footer-form-icon {
     fill: #f4f4fd;
