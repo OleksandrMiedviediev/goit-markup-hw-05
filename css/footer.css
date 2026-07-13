@@ -31,6 +31,7 @@
 .footer-container{ 
     display: flex;
     flex-direction: row;
+    align-items: flex-start;
 }
 .footer-container-logo{
     margin-right: 120px;
@@ -38,6 +39,7 @@
 .footer-media{
     display: flex;
     flex-direction: column;
+    margin-right: 83px;
 }
 .footer-media-text{
     font-weight: 500;
@@ -71,4 +73,64 @@
 .footer-item-link:hover, 
 .footer-item-link:focus {
     background-color: #31d0aa;
+}
+.footer-form-title {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    color: #FFFFFF;
+    margin-bottom: 16px;
+}
+.footer-form {
+    display: flex;
+}
+.footer-form-label {
+    line-height: 1.17;
+}
+.footer-form-input {
+    width: 264px;
+    height: 40px;
+    border-radius: 4px;
+    border: 1px solid #ffffff;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.15);
+    padding-left: 16px;
+    background-color: transparent;
+    margin-right: 24px;
+    font-size: 12px;
+    line-height: 1.5;
+    letter-spacing: 0.04em;
+    filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.15));
+    color: #ffffff;
+
+}
+.footer-form-input::placeholder {
+    color: #ffffff;
+    font-family: Roboto;
+    font-size: 12px;
+    line-height: 1.17;
+    letter-spacing: 0.04em;
+    outline: transparent;
+}
+.footer-form-btn {
+    height: 40px;
+    padding: 8px 24px;
+    border-radius: 4px;
+    background-color: #4D5AE5;
+    color: #ffffff;
+    text-align: center;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.64px;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    min-width: 165px;
+    font-weight: 500;
+    cursor: pointer;
+}
+.footer-form-icon {
+    fill: #f4f4fd;
 }
